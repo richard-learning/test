@@ -1,0 +1,47 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.env/
+.venv/
+env/
+venv/
+
+# Python distribution / build artifacts
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# SQLite database (for Django modules using SQLite)
+*.sqlite3
+
+# Jupyter Notebook autosaves
+.ipynb_checkpoints/
+
+# VS Code project settings
+.vscode/
+
+# macOS / Windows system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment/config files (optional)
+.env
+*.env
+
+# Codespaces metadata
+*.code-workspace
+
+# Dev container cache files (optional)
+.devcontainer/devcontainer.json~

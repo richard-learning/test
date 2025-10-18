@@ -1,0 +1,6 @@
+# NOTE: This requirements.txt file is kept as reference for local development.
+# Since we will be using containers, this file is not actively used.
+# You may use it if you want to build and run locally.
+ipykernel
+jupyter
+matplotlib

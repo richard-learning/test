@@ -1,0 +1,37 @@
+
+  // This devcontainer.json configures the development environment for the Python Base project.
+  // It specifies the container image, VS Code extensions, settings, features, and port forwarding.
+  // Use this file to ensure a consistent and reproducible setup for all contributors.
+
+
+{
+  "name": "Python Base (GHCR)",
+  "image": "ghcr.io/richard-learning/py-base:1.0",
+  "initializeCommand": "docker pull ghcr.io/richard-learning/py-base:1.0",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-toolsai.jupyter",
+        "ms-azuretools.vscode-docker",
+        "esbenp.prettier-vscode"
+      ],
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/local/bin/python",
+        "editor.formatOnSave": true
+      }
+    }
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {},
+    "ghcr.io/devcontainers/features/common-utils:2": {}
+  },
+  "forwardPorts": [8000, 8501, 8888],
+
+  // Keep hooks light. If a repo has a small extras file, install it here.
+  "onCreateCommand": "true",
+  "updateContentCommand": "if [ -f requirements-extra.txt ]; then pip install -r requirements-extra.txt; fi",
+  "postCreateCommand": "true"
+}
+
